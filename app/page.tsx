@@ -61,19 +61,17 @@ export default function Home() {
   };
 
   // Naya marquee animation variant clients ke liye
-  const marqueeVariants = {
-    animate: {
-      x: [0, -1000],
-      transition: {
-        x: {
-          repeat: Infinity,
-          repeatType: "loop",
-          duration: 20,
-          ease: "linear",
-        },
-      },
+ const marqueeVariants: Variants = {
+  animate: {
+    x: [0, -1000],
+    transition: {
+      repeat: Infinity,
+      repeatType: "loop",
+      duration: 20,
+      ease: "linear" as const,
     },
-  };
+  },
+};
 
   return (
     <div className="overflow-hidden bg-slate-50">
